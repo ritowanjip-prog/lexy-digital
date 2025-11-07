@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Lexy Digital — Digital Marketing (Kenya)</title>
+  <meta name="description" content="Digital marketing services in Kenya — social media, ads, SEO, content and consulting. Based in Nairobi, serving Kenyan SMEs and startups." />
+  <meta name="keywords" content="digital marketing Kenya, Nairobi digital marketer, social media management Kenya, SEO Kenya, Facebook ads Kenya" />
+  <meta name="author" content="Lexy" />
+  <!-- Open Graph for better sharing -->
+  <meta property="og:title" content="Lexy Digital — Digital Marketing (Kenya)" />
+  <meta property="og:description" content="Social media, SEO, paid ads, content and growth for Kenyan businesses." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_KE" />
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+
+  <style>
+    /* Simple, modern responsive styles */
+    :root{--accent:#0b74de;--dark:#0b1724;--muted:#6b7280;--glass: rgba(255,255,255,0.06)}
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;line-height:1.5;margin:0;color:#0f1724;background:linear-gradient(180deg,#f8fafc, #ffffff)}
+    header{backdrop-filter: blur(6px);position:sticky;top:0;z-index:40;background:rgba(255,255,255,0.7);border-bottom:1px solid #edf2f7}
+    .container{max-width:1100px;margin:0 auto;padding:1rem}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+    .brand{display:flex;align-items:center;gap:.6rem;font-weight:700}
+    .brand .logo{width:44px;height:44px;border-radius:8px;display:inline-grid;place-items:center;background:var(--accent);color:white;font-weight:800}
+    nav a{margin-left:1rem;text-decoration:none;color:var(--dark);font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr;gap:1.25rem;padding:3rem 0}
+    .hero-inner{display:flex;flex-direction:column;gap:1rem}
+    .h1{font-size:clamp(1.6rem,3.6vw,2.4rem);margin:0}
+    .lead{color:var(--muted);max-width:60ch}
+    .cta-row{display:flex;gap:.75rem;flex-wrap:wrap}
+    .btn{padding:.65rem 1rem;border-radius:10px;border:0;cursor:pointer;font-weight:700}
+    .btn-primary{background:var(--accent);color:#eef6ff}
+    .btn-ghost{background:transparent;border:1px solid #eef6ff}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:2rem 0}
+    .card{background:#eef6ff;border-radius:12px;padding:1rem;box-shadow:0 6px 18px rgba(11,23,36,0.06)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+    .portfolio img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+    footer{padding:2rem 0;color:var(--muted)}
+
+    /* contact form */
+    form{display:grid;gap:.75rem}
+    input,textarea,select{padding:.6rem;border-radius:8px;border:1px solid #e6eef6}
+    textarea{min-height:120px;resize:vertical}
+
+    /* Responsive */
+    @media (max-width:900px){.services{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,1fr)}.hero{padding:2rem 0}}
+    @media (max-width:600px){.services{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.nav a{display:none}}
+
+    /* small helper */
+    .muted{color:var(--muted)}
+    .pill{display:inline-block;padding:.25rem .5rem;border-radius:999px;font-weight:700;background:var(--glass)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">LD</div>
+        <div>
+          <div style="font-size:.95rem">Lexy Digital</div>
+          <div style="font-size:.72rem;color:var(--muted)">Digital marketing — Kenya</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-inner">
+        <h1 class="h1">Grow your business in Kenya with smart digital marketing</h1>
+        <p class="lead">I help Kenyan SMEs, startups and freelancers increase leads, sales and brand reach using targeted social media, Google & Facebook ads, local SEO and high-converting content.</p>
+        <div class="cta-row">
+          <button class="btn btn-primary" id="bookBtn">Book a free call</button>
+          <a class="btn btn-ghost" href="#portfolio">See my work</a>
+          <span class="pill">Based in Nairobi</span>
+        </div>
+      </div>
+
+      <div style="align-self:center">
+        <div class="card">
+          <h3 style="margin:0 0 .5rem 0">Services</h3>
+          <ul style="margin:0;padding-left:1.1rem;color:var(--muted)">
+            <li>Social media management (Facebook, Instagram, TikTok)</li>
+            <li>Paid advertising (Meta & Google Ads)</li>
+            <li>Local SEO & Google Business Profile</li>
+            <li>Content creation: short videos, copywriting, design</li>
+            <li>Strategy & consulting for Kenyan markets</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>What I do</h2>
+      <div class="services">
+        <div class="card">
+          <h4>Social Media Management</h4>
+          <p class="muted">Content calendar, posting, community management and performance reporting.</p>
+        </div>
+        <div class="card">
+          <h4>Paid Ads</h4>
+          <p class="muted">Setup & manage Meta and Google campaigns with KPI-driven optimisation.</p>
+        </div>
+        <div class="card">
+          <h4>SEO & Local Search</h4>
+          <p class="muted">Improve organic visibility for Kenyan searchers and optimise your Google Business Profile.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio">
+      <h2>Portfolio</h2>
+      <p class="muted">Selected campaigns and content made for Kenyan brands (screenshots, ad results & short case notes).</p>
+      <div class="grid portfolio" style="margin-top:1rem">
+        <div class="card"><img src="https://images.unsplash.com/photo-1556742044-3c52d6e88c62?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="project-1"><h5>Service bookings — Nairobi</h5><p class="muted">Optimised for phone leads</p></div>
+
+        <div class="card"><img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="project-2"><h5>Service bookings — Mombasa</h5><p class="muted">Optimised for phone leads</p></div>
+        <div class="card"><img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="project-3"><h5>Brand awareness — Kenya-wide</h5><p class="muted">High reach, low CPC</p></div>
+      </div>
+    </section>
+
+    <section id="testimonials" style="margin-top:2rem">
+      <h2>What clients say</h2>
+      <div class="grid" style="margin-top:1rem">
+        <div class="card">“Lexy helped our sales grow and set up ads we could afford.” — <strong>Small retail</strong></div>
+        <div class="card">“Great communicator and fast turnarounds.” — <strong>Event Planner</strong></div>
+        <div class="card">“We doubled our bookings after the campaign.” — <strong>Services</strong></div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:2rem">
+      <h2>Contact & Hire</h2>
+      <p class="muted">Quick ways to reach me in Kenya:</p>
+      <ul>
+        <li>Email: <a href="mailto:ritowanjip@gmail.com">ritowanjip@gmail.com.com</a></li>
+        <li>WhatsApp: <a id="waLink" href="https://wa.me/254711656498?text=Hi%20Lexy!%20I'm%20interested%20in%20digital%20marketing%20services">+254 711656498</a></li>
+        <li>Phone: +254 711656498</li>
+      </ul>
+
+      <div style="display:grid;grid-template-columns:1fr 380px;gap:1rem;margin-top:1rem">
+        <div class="card">
+          <h3>Message me</h3>
+          <form id="contactForm">
+            <label>Your name <input type="text" id="name" required placeholder="Jane Mwangi"></label>
+            <label>Email <input type="email" id="email" required placeholder="you@business.co.ke"></label>
+            <label>Service interested in
+              <select id="service">
+                <option>Social media</option>
+                <opttion>Paid Ads</option>
+                <option>SEO</option>
+                <option>Strategy/Consulting</option>
+              </select>
+            </label>
+            <label>Message <textarea id="message" placeholder="Tell me about your business and goals"></textarea></label>
+            <button type="submit" class="btn btn-primary">Send message</button>
+            <p id="formResult" class="muted" style="margin:0;padding-top:.5rem"></p>
+          </form>
+        </div>
+
+        <aside class="card">
+          <h4>Payment & bookings</h4>
+          <p class="muted">I accept payment via M-Pesa. For payments we can use M-Pesa till/paybill — details provided on proposal.</p>
+          <h4 style="margin-top:1rem">Free discovery call</h4>
+          <p class="muted">Book a 20-minute call to discuss goals and get a tailored plan.</p>
+          <button class="btn btn-primary" id="bookCall">Book call (Zoom/Meet)</button>
+        </aside>
+      </div>
+    </section>
+
+    <section style="margin-top:2rem">
+      <h2>Starter Packages (example)</h2>
+      <div class="grid" style="margin-top:1rem">
+        <div class="card"><h4>Starter</h4><p class="muted">Social posting + 1 campaign — KSh 20,000 / month</p></div>
+        <div class="card"><h4>Growth</h4><p class="muted">Ads + content + reporting — KSh 45,000 / month</p></div>
+        <div class="card"><h4>Pro</h4><p class="muted">Full management + strategy — Custom pricing</p></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap">
+      <div>
+        <strong>Lexy Digital</strong><div class="muted">Helping Kenyan businesses grow online</div>
+      </div>
+      <p>© " + 11<sup>th</sup>november,2025 + " Lexy Digital — Nairobi, Kenya</p>
+     </footer>
+
+  <script>
+    // Client-side interactions
+    document.getElementById('bookBtn').addEventListener('click', function(){
+      // opens WhatsApp prefilled message for quick booking
+      window.open(document.getElementById('waLink').href, '_blank')
+    })
+
+    document.getElementById('bookCall').addEventListener('click', function(){
+      // opens mail client to request meeting — you can replace with Calendly/YouCanBookMe link
+      window.location.href = 'mailto:ritowanjip@gmail.com?subject=Book%20a%20discovery%20call&body=Hi%20Lexy,%0A%0AI%20would%20like%20to%20book%20a%2020-minute%20call.%20Please%20share%20available%20slots.%0A%0AThanks.'
+    })
+
+    // Simple contact form handler — change to your server endpoint or form handler (Formspree, Getform, Netlify forms, etc.)
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = document.getElementById('name').value.trim();
+      var email = document.getElementById('email').value.trim();
+      var service = document.getElementById('service').value;
+      var message = document.getElementById('message').value.trim();
+      if(!name || !email) { document.getElementById('formResult').textContent = 'Please enter name and email.'; return }
+
+      // For now we open the mail client prefilled so messages land in your email.
+      var subject = encodeURIComponent('Website enquiry from ' + name + ' — ' + service);
+      var body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\nService: ' + service + '\n\nMessage:\n' + message);
+      window.location.href = 'mailto:ritowanjip@gmail.com?subject=' + subject + '&body=' + body;
+      document.getElementById('formResult').textContent = 'Opening your mail client — send to complete the message.';
+    })
+
+    // Small enhancement: replace footer year placeholder with real year
+    (function(){
+      var foot = document.querySelector('footer .container div:last-child');
+      if(foot) foot.textContent = '© ' + new Date().getFullYear() + ' Lexy Digital — Nairobi, Kenya';
+    })();
+  </script>
+
+  <!--
+    How to use this file:
+    1. Replace all example contact details (lexy@example.com, WhatsApp number) with your real ones.
+    2. Upload the file to any static host (Netlify, Vercel, GitHub Pages) or your web host.
+    3. For form submissions, replace the mailto-based handler with Formspree/Getform API or your server endpoint.
+    4. To integrate payment (M-Pesa), include payment instructions in the proposal or integrate a backend that sends invoices.
+    5. To add Google Analytics or Meta Pixel, paste their script snippet into <head> as needed.
+
+    Need this as a React app or want me to wire up Calendly / payment links / MPesa integration? Tell me and I will prepare the next version.
+  -->
+</body>
+</html>
